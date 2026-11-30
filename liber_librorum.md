@@ -3,12 +3,12 @@
 ## Introduction
 Written by Shiloh Antony John, concepts outside of books may be included. I try to maintain maximum accuracy but the document may contain mistakes which I am not liable for. These are personal study notes intended for educational purposes and readers are heavily encouraged to buy original books.
 # Index
-## **[Bible](#bible)**
+## **[Bible](#bible-1)**
 * [Ruth](#ruth)
 * [Ezra](#ezra)
 * [Proverbs by King Solomon](#proverbs-by-king-solomon)
-* [Rest of the books in the Bible](rest-of-the-books-in-the-bible)
-## **[Psychology / Self help](#psychology--self-help)**
+* [Rest of the books in the Bible](#rest-of-the-books-in-the-bible)
+## **[Psychology / Self help](#psychology--self-help-1)**
 * [Atomic Habits by James Clear](#atomic-habits-by-james-clear)
 * [Surrounded by Idiots by Thomas Erikson](#surrounded-by-idiots-by-thomas-erikson)
 * [Think again by Adam Grant](#think-again-by-adam-grant)
@@ -22,10 +22,10 @@ Written by Shiloh Antony John, concepts outside of books may be included. I try 
 * [Lean In by Sheryl Sandberg](#lean-in-by-sheryl-sandberg)
 * [Games People Play by Eric Berne](#games-people-play-by-eric-berne)
 * [The Courage to be Disliked by Ichiro Kishimi and Fumitake Koga](#the-courage-to-be-disliked-by-ichiro-kishimi-and-fumitake-koga)
-## **[GK](#gk)**
+## **[GK](#gk-1)**
 * [Small Data by Martin Lindstrom](#small-data-by-martin-lindstrom)
 * [Startup Nation by Dan Senor and Saul Singer](#startup-nation-by-dan-senor-and-saul-singer)
-## **[Entrepreneurship](#entrepreneurship)**
+## **[Entrepreneurship](#entrepreneurship-1)**
 * [Business etiquette by Shital Kakkar Mehra](#business-etiquette-by-shital-kakkar-mehra)
 * [0 to 1 by Peter Thiel with Blake Masters](#0-to-1-by-peter-thiel-with-blake-masters)
 * [Hard things about Hard things by Ben Horowitz](#hard-things-about-hard-things-by-ben-horowitz)
@@ -37,13 +37,13 @@ Written by Shiloh Antony John, concepts outside of books may be included. I try 
 * [Rework by Jason Fried and David Heinemeier Hansson](#rework-by-jason-fried-and-david-heinemeier-hansson)
 * [The 1 Thing by Gary Keller and Jay Papasan](#the-1-thing-by-Gary-keller-and-jay-papasan)
 * [Build by Tony Fadell](#build-by-tony-fadell)
-## **[Brain / Biology](#brain--biology)**
+## **[Brain / Biology](#brain--biology-1)**
 * [DOSE by TJ Power](#dose-by-tj-power)
 * [Genome by Matt Ridley](#genome-by-matt-ridley)
 * [The Death of Death by José Luis Cordeiro and David Wood](#the-death-of-death-by-josé-luis-cordeiro-and-david-wood)
 * [The Brain Book by Phil Dobson](#the-brain-book-by-phil-dobson)
 * [You are not Your Brain by Jeffrey M. Schwartz, M.D. and Rebecca Gladding MD // This book is also self help](#you-are-not-your-brain-by-jeffrey-m-schwartz-md-and-rebecca-gladding-md--this-book-is-also-self-help)
-## **[Communication](#communication)**
+## **[Communication](#communication-1)**
 * [How to Talk to Anyone by Leil Lowndes](#how-to-talk-to-anyone-by-leil-lowndes)
 * [The Power of Persuasion by Rudy Nash](#the-power-of-persuasion-by-rudy-nash)
 * [Never Split the Difference by Chris Voss](#never-split-the-difference-by-chris-voss)
