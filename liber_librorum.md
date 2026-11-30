@@ -3,6 +3,11 @@
 ## Introduction
 Written by Shiloh Antony John, concepts outside of books may be included. I try to maintain maximum accuracy but the document may contain mistakes which I am not liable for. These are personal study notes intended for educational purposes and readers are heavily encouraged to buy original books.
 # Index
+**[Bible](#bible)**
+* [Ruth](#ruth)
+* [Ezra](#ezra)
+* [Proverbs by King Solomon](#proverbs-by-king-solomon)
+* [Rest of the books in the Bible](rest-of-the-books-in-the-bible)
 * **[Psychology / Self help](#psychology--self-help)**
 * [Atomic Habits by James Clear](#atomic-habits-by-james-clear)
 * [Surrounded by Idiots by Thomas Erikson](#surrounded-by-idiots-by-thomas-erikson)
@@ -12,7 +17,6 @@ Written by Shiloh Antony John, concepts outside of books may be included. I try 
 * [Dont sweat the small stuff by Richard Carlson](#Dont-sweat-the-small-stuff-by-richard-carlson)
 * [The get things done book by Mikael Krogerus and Roman Tschäppeler](#the-get-things-done-book-by-mikael-krogerus-and-roman-tschäppeler)
 * [Art of Creative Thinking](#art-of-creative-thinking)
-* [Proverbs by King Solomon](#proverbs-by-king-solomon)
 * [48 Laws of Power by Robert Greene](#48-laws-of-power-by-robert-greene)
 * [In Sheep’s Clothing by George Simon](#in-sheeps-clothing-by-george-simon)
 * [Lean In by Sheryl Sandberg](#lean-in-by-sheryl-sandberg)
@@ -23,7 +27,7 @@ Written by Shiloh Antony John, concepts outside of books may be included. I try 
 * [Startup Nation by Dan Senor and Saul Singer](#startup-nation-by-dan-senor-and-saul-singer)
 * **[Entrepreneurship](#entrepreneurship)**
 * [Business etiquette by Shital Kakkar Mehra](#business-etiquette-by-shital-kakkar-mehra)
-* [0 to 1 by  Peter Thiel with Blake Masters](#0-to-1-by--peter-thiel-with-blake-masters)
+* [0 to 1 by Peter Thiel with Blake Masters](#0-to-1-by-peter-thiel-with-blake-masters)
 * [Hard things about Hard things by Ben Horowitz](#hard-things-about-hard-things-by-ben-horowitz)
 * [Beyond Entrepreneurship by Jim Collins and William C. Lazier](#beyond-entrepreneurship-by-jim-collins-and-william-c-lazier)
 * [Leapfrog by Mukesh Sud and Priyank Narayan](#leapfrog-by-mukesh-sud-and-priyank-narayan)
@@ -44,6 +48,28 @@ Written by Shiloh Antony John, concepts outside of books may be included. I try 
 * [The Power of Persuasion by Rudy Nash](#the-power-of-persuasion-by-rudy-nash)
 * [Never Split the Difference by Chris Voss](#never-split-the-difference-by-chris-voss)
 * [Public speaking tips (not a book)](#public-speaking-tips-not-a-book)
+# Bible
+## Ruth:
+    * Ruth was the gentile great grand mother of King David
+## Ezra:
+    * King Cyrus of Persia freed the Israelites from Babylonian captivity
+    * Ezra made the Israelities divorce non Jewish spouses (wives), and send them and their children home
+## Proverbs by King Solomon:
+    * Fear of God is the beginning of wisdom
+    * Lead a Christian life
+    * Don't do anything against God
+    * Marry a God fearing, non nagging woman
+    * Don't talk with fools
+## Rest of the books in the Bible:
+    * The Jews were first in Israel, then went to Egypt and then were rescued from Egypt by God
+    * The first major Canaanite city Israelites conquered was Jericho and its walls fell, this happened after the Jews were rescued from Egypt
+    * Rahab hid Israelite spies and she was spared when the walls of Jericho fell
+    * Rahab was a gentile great great grandmonther of Kind David who was a prostitute but converted to Judaism
+    * God fulfilled the covenant with the Jews with Christ, he did not replace it
+    * Rationally do good over emotionally choosing evil
+    * You need to see the world through a lens of love
+    * Do not discriminate between the rich and the poor
+    * All good habits and deeds are gifts from God, everything you have is a gift from God
 # Psychology / Self help
 ## Atomic Habits by James Clear:
     * Cue - To break a habit, remove cue
@@ -119,12 +145,6 @@ Written by Shiloh Antony John, concepts outside of books may be included. I try 
     * Dramatic representation
     * Don't listen to loved ones always. Someone got a Nobel Prize for drinking Pylori Gut Bacteria and curing himself with antibiotics
     * Focus
-## Proverbs by King Solomon:
-    * Fear of God is the beginning of wisdom
-    * Lead a Christian life
-    * Don't do anything against God
-    * Marry a God fearing, non nagging woman
-    * Don't talk with fools
 ## 48 Laws of Power by Robert Greene:
     * Stay neutral
     * Talk about why it's better for them your way instead of relying on mercy
@@ -175,7 +195,7 @@ Written by Shiloh Antony John, concepts outside of books may be included. I try 
     * BREAD - Bread on left, Drink on right
     * Study culture of the place and act accordingly
     * Don't talk politics and religion as they ignite passion
-## 0 to 1 by  Peter Thiel with Blake Masters:
+## 0 to 1 by Peter Thiel with Blake Masters:
     * Monopolies claim to be small and small companies claim to be big, Monopolies do this to avoid breaking up
     * There are 4 essential things to build a large company:
         * Patented tech of something that's 10x better that what exists or some breakthrough like cure for cancer
