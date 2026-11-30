@@ -1,7 +1,7 @@
 # B.O.B
 # Book of Books
 ## Introduction
-Written by Shiloh Antony John, concepts outside of books may be included. I try to maintain maximum accuracy but the document may contain mistakes which I am not liable for. These are personal study notes intended for educational purposes and readers are heavily encouraged to buy original books.
+A detailed compilation of books that strips away all the fluff for radical efficiency. Written by Shiloh Antony John, it covers communication, self-help, psychology, biology, and entrepreneurship. Concepts outside of the books may also be included. I try to maintain maximum accuracy, but the document may contain mistakes, which I am not liable for. These are personal study notes intended for educational purposes, and readers are heavily encouraged to buy the original books.
 # Index
 ## **[Bible](#bible-1)**
 * [Ruth](#ruth)
