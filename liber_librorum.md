@@ -70,6 +70,7 @@ A detailed compilation of books that strips away all the fluff for radical effic
     * You need to see the world through a lens of love
     * Do not discriminate between the rich and the poor
     * All good habits and deeds are gifts from God, everything you have is a gift from God
+	* Don't boast about what you are going to do next
 # Psychology / Self help
 ## Atomic Habits by James Clear:
     * Cue - To break a habit, remove cue
