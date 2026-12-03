@@ -6,6 +6,7 @@ A detailed compilation of books that strips away all the fluff for radical effic
 ## **[Bible](#bible-1)**
 * [Ruth](#ruth)
 * [Ezra](#ezra)
+* [Esther](#esther)
 * [Proverbs by King Solomon](#proverbs-by-king-solomon)
 * [Rest of the books in the Bible](#rest-of-the-books-in-the-bible)
 ## **[Psychology / Self help](#psychology--self-help-1)**
@@ -54,6 +55,16 @@ A detailed compilation of books that strips away all the fluff for radical effic
 ## Ezra:
     * King Cyrus of Persia freed the Israelites from Babylonian captivity
     * Ezra made the Israelities divorce non Jewish spouses (wives), and send them and their children home
+## Esther:
+	* Mordecai was Esther's cousin and he adopted her as his own daughter
+	* Mordecai saves the king from a plot to kill the king
+	* The king of Persia divorced Queen Vashti because she didn't present in front of an audience when the king asked her to
+	* The king then marries Esther who was Jewish and beautiful and crowns her Queen
+	* Mordecai doesn't bow down to Haman and Haman uses that as an excuse to draft a plan wipe out the Jewish race
+	* The king approves Haman's plan to wipe out the Jews
+	* Esther pleads to the king and reveals her identity to not wipe out the Jews
+	* The Jews are saved and the day Haman planned to wipe out the Jews get celebrated as Purim
+	* On Purim, the Jews exchange food and give to the needy
 ## Proverbs by King Solomon:
     * Fear of God is the beginning of wisdom
     * Lead a Christian life
@@ -64,7 +75,7 @@ A detailed compilation of books that strips away all the fluff for radical effic
     * The Jews were first in Israel, then went to Egypt and then were rescued from Egypt by God
     * The first major Canaanite city Israelites conquered was Jericho and its walls fell, this happened after the Jews were rescued from Egypt
     * Rahab hid Israelite spies and she was spared when the walls of Jericho fell
-    * Rahab was a gentile great great grandmonther of Kind David who was a prostitute but converted to Judaism
+    * Rahab was a gentile great great grandmother of Kind David who was a prostitute but converted to Judaism
     * God fulfilled the covenant with the Jews with Christ, he did not replace it
     * Rationally do good over emotionally choosing evil
     * You need to see the world through a lens of love
@@ -234,7 +245,7 @@ A detailed compilation of books that strips away all the fluff for radical effic
 ## Leapfrog by Mukesh Sud and Priyank Narayan:
     * Push beyond comfort zone
     * Give people nudges. Eg: Messi vs Ronaldo trash can
-    * Use such nudges to alter behaviour
+    * Use such nudges to alter behavior
     * Think critically
 ## The Almanack of Naval Ravikant by Eric Jorgenson:
     * Surround yourself with people who bring you up
