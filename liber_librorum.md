@@ -6,6 +6,7 @@ A detailed compilation of books that strips away all the fluff for radical effic
 ## **[Bible](#bible-1)**
 * [Ruth](#ruth)
 * [Ezra](#ezra)
+* [Judith](#judith)
 * [Esther](#esther)
 * [Proverbs by King Solomon](#proverbs-by-king-solomon)
 * [Rest of the books in the Bible](#rest-of-the-books-in-the-bible)
@@ -55,6 +56,13 @@ A detailed compilation of books that strips away all the fluff for radical effic
 ## Ezra:
     * King Cyrus of Persia freed the Israelites from Babylonian captivity
     * Ezra made the Israelities divorce non Jewish spouses (wives), and send them and their children home
+## Judith:
+	* The king of Assyria conquered vast amounts of territory and committed genocide there
+	* He ordered all the people of the land to worship only him and no other gods
+	* Judith, who was a beautiful Jewish woman, lured and killed the top commander of the Assyrian military
+	* She thus saved Israel from death
+	* Have hope in God's plan
+	* Don't boast
 ## Esther:
 	* Mordecai was Esther's cousin and he adopted her as his own daughter
 	* Mordecai saves the king from a plot to kill the king
