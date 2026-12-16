@@ -90,6 +90,10 @@ A detailed compilation of books that strips away all the fluff for radical effic
     * Do not discriminate between the rich and the poor
     * All good habits and deeds are gifts from God, everything you have is a gift from God
 	* Don't boast about what you are going to do next
+	* Love thy neighbor as you love yourself
+	* Bless those who persecute you; don't curse
+	* Always rejoice in the Lord
+	* Pray for religious authorities
 # Psychology / Self help
 ## Atomic Habits by James Clear:
     * Cue - To break a habit, remove cue
