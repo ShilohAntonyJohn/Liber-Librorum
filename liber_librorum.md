@@ -94,6 +94,7 @@ A detailed compilation of books that strips away all the fluff for radical effic
 	* Bless those who persecute you; don't curse
 	* Always rejoice in the Lord
 	* Pray for religious authorities
+	* Conquer evil with good
 # Psychology / Self help
 ## Atomic Habits by James Clear:
     * Cue - To break a habit, remove cue
